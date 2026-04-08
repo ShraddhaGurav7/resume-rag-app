@@ -1,7 +1,11 @@
 fastapi
 uvicorn
-langchain
+transformers
+torch
 faiss-cpu
+langchain
+langchain-community
+langchain-huggingface
 pypdf
-sentence-transformers
 python-multipart
+sentence-transformers
